@@ -1,0 +1,6 @@
+{
+  "name": "口算飞行棋 3D",
+  "description": "3D 立体桌面口算飞行棋：10/20/100 以内加减法与乘法对战，支持经典/骰子/极速模式、AI 陪玩、特殊棋格与错题回顾。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
